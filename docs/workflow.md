@@ -11,6 +11,6 @@
 | Cassis-managed branches | [Context in git → Cassis-managed branches](https://docs.getcassis.com/git/#managed-branches) |
 | The troubleshooting table | [Context in git → Troubleshooting](https://docs.getcassis.com/git/#troubleshooting) |
 
-The CLI has grown since this page was written: it now also formats (`fmt`), downloads the context (`context pull`) and a local source-schema snapshot (`schema pull`), probes questions through the agent (`context test`), runs your eval suite (`eval run`), and manages its cases (`eval add-case`, `eval list-cases`, `eval delete-case`). See [docs.getcassis.com/cli](https://docs.getcassis.com/cli/).
+The CLI has grown since this page was written: it now also formats (`fmt`), downloads the context (`context pull`) and a local source-schema snapshot (`schema pull`), probes questions through the agent (`context test`), runs your eval suite (`eval run`), and manages its cases (`eval cases add`, `eval cases list`, `eval cases delete`). See [docs.getcassis.com/cli](https://docs.getcassis.com/cli/).
 
 This repository keeps the [example context trees](../examples/). See the [README](../README.md).
