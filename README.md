@@ -34,7 +34,7 @@ Cassis still reads the old `_project.yml` and `_domain.yml` files, so an un-migr
 | Topic | Where |
 |---|---|
 | The file format, field by field | [docs.getcassis.com/reference/schema](https://docs.getcassis.com/reference/schema/) |
-| Keeping the context in Git: connecting a repo and the pull request loop | [docs.getcassis.com/build/git-workflow](https://docs.getcassis.com/build/git-workflow/) |
+| Keeping the context in Git: connecting a repo and the pull request loop | [docs.getcassis.com/build/git-connect](https://docs.getcassis.com/build/git-connect/) |
 | The CLI command reference | [docs.getcassis.com/reference/cli](https://docs.getcassis.com/reference/cli/) |
 | Copy-paste CI recipes for GitHub Actions and GitLab CI | [docs.getcassis.com/build/ci](https://docs.getcassis.com/build/ci/) |
 | Letting analytics agents curate the context | [docs.getcassis.com/curate/agent](https://docs.getcassis.com/curate/agent/) |

@@ -23,7 +23,7 @@
 # This workflow validates trees that live under examples/, so it runs one step
 # per tree. In your own repository the context tree sits at the root, so it
 # is a single `cassis context check`. Copy-paste recipes for your own CI,
-# including the eval and publish jobs, are at https://docs.getcassis.com/cli/#ci
+# including the eval and publish jobs, are at https://docs.getcassis.com/build/ci/
 
 name: validate
 
