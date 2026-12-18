@@ -23,6 +23,10 @@ cassis context check              # the same validation as the pull request chec
 
 In a checkout bound to a project (`cassis/project.yml`, `--project`, or `CASSIS_PROJECT_ID`), `check` also cross-checks the tree against your source schema: references to tables or columns the warehouse doesn't have print as **advisory warnings** — they never fail the check. A freshly copied example will warn about every table until you remodel it onto your own schema; that's expected.
 
+Review the root `AGENTS.md` section written by `cassis context fmt` along with the guide under `cassis/`. An existing root `CLAUDE.md` also gets the section unless it imports `AGENTS.md`.
+
+For a Snowflake project with an Ossie YAML file, use cassis-cli 4.3 or later and run `cassis semantic-view generate path/to/view.yml` before checking the context. Keep definitions in the view file and guidance in the domain README. See [Snowflake semantic views](https://docs.getcassis.com/reference/cli/semantic-view/).
+
 ## Domains are Markdown files
 
 Domains changed format in cassis-cli 1.1.0. Each one is the `README.md` of a directory under `cassis/domains/`, with YAML frontmatter for the structured fields and the domain's prose in the body. Tables, joins and metrics stay YAML.
